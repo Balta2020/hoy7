@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1, EVENTO 1
+http://190.92.10.66:4000/play/a001/index.m3u8
+#EXTINF:-1, EVENTO 2
+https://99a1.crackstreamslivehd.com/tudn_usa/tracks-a1/mono.m3u8?ip=201.220.137.236&token=4c0191ba91cd0ef40f0f068f706895ce42f3aab4-39-1762176247-1762122247
+#EXTINF:-1, EVENTO 3
+https://2.betzta.com/canal5/mono.m3u8?token=2c8ecccd0547b37ff0710d2217d8ea7d2b905bbf-53-1762148464-1762130464
+#EXTINF:-1, EVENTO 4
+https://maz1.vdcast.live/HCz8yeP7nRr5Jh4OKj_GpA/1762160228/3230312e3232302e3133372e323336/ff414/playlist.m3u8
